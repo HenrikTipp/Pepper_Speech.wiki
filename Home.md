@@ -4,7 +4,7 @@ Talking Pepper was a student project in the AI-Lab, If you find it interesting, 
 
 The purpose of Talking pepper was to enable pepper to speak freely/ have smalltalk with you, to greet you, to give you some basic information like directions. Since repeatedly getting greeted by a robot could be annoying you should be able to customize how pepper should interact with you.
 
-### Installation
+## Installation
 
 Everything was tested on a Ubuntu 22.04 as well as Ubuntu 20.04.
 To use this speech module for pepper you will need both a python2.7 and a python 3.1o installation on your system. 
@@ -60,3 +60,7 @@ whisper needs to be installed using
 `sudo apt update && sudo apt install ffmpeg`
 
 
+## Program Workflow
+![uml](https://github.com/HenrikTipp/Pepper_Speech/assets/147323798/a4b76987-fbad-4fea-979c-4c492fe4424a)
+The program is controlled by the Pepper_Speech class in pepper_speech.py which is the main file from which the programm can be executed. When started the user will be asked to provide an id, this would come from the facial recognition if combined.
+All models are initialized

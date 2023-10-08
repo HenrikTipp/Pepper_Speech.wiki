@@ -65,7 +65,7 @@ whisper needs to be installed using
 
 
 
-The program is controlled by the Pepper_Speech class in pepper_speech.py which is the main file from which the programm can be executed. When started the user will be asked to provide an id, this would come from the facial recognition if combined.
+The program is controlled by the Pepper_Speech class in [pepper_speech.py](https://github.com/HenrikTipp/Pepper_Speech/blob/main/speech-recognition/pepper_speech.py) which is the main file from which the programm can be executed. When started the user will be asked to provide an id, this would come from the facial recognition if combined.
 
 Pepper_Speech initializes a [whisper](https://openai.com/research/whisper) speech recognition model in the speech recognition class which will be used to transcribe the audio files from the pepper robot into text. It also initializes a [persona](https://huggingface.co/af1tang/personaGPT?text=Hey+my+name+is+Julien%21+How+are+you%3F) language model in the Language_Model class. Lastly it initializes a basig sentiment analysis model from huggingface to determine when people respond positively or negatively to questions.
 Through the Employee_Register class a list of known employees is also loaded with their preferences about how they should be addressed and how often pepper should greet them.
@@ -85,4 +85,9 @@ Current options from the side of the user are asking to customize the profile in
 8. The tts voice of pepper could be replaced with a more modern ai tts and the audiofiles could be sent to pepper and played.
 9. The voice recording currently records multiple sound segments and appends them, a constant stream could improve audio quality and responsiveness.
 10. The audio recorded by pepper has a lot of background noise. Disabling peppers movement to prevent motor noises or filtering the audio may improve speech recognition.
+
+
+## How to use
+
+After installing the prerequisites, add all known employees to the csv and start the robot. If the Robots IP has changed it needs to be adjusted in [speech_recording.py](https://github.com/HenrikTipp/Pepper_Speech/blob/main/speech-recognition/speech_recording.py) and [text_to_speech.py](https://github.com/HenrikTipp/Pepper_Speech/blob/main/speech-recognition/text_to_speech.py). Otherwise just run [pepper_speech.py](https://github.com/HenrikTipp/Pepper_Speech/blob/main/speech-recognition/pepper_speech.py) and enter the ID of an employee or a new ID in the console and pepper should start talking with you.
 

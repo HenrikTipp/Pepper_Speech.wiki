@@ -68,3 +68,18 @@ Pepper_Speech initializes a [whisper](https://openai.com/research/whisper) speec
 Through the Employee_Register class a list of known employees is also loaded with their preferences about how they should be addressed and how often pepper should greet them.
 If the ID is known from that database an appropriate greeting is constructed in the Voiceline_Manager, otherwise a generic greeting is given. Any first time conversation partners are asked to customize their profile, where they can give their name, title and how often they wish to be greeted. After this or directly after the greeting on repeated conversations the system will enter smalltalk mode where a small language model will generate responses for anything a user may say. The user responses are analyzed for certain keywords like "customize" to customize the profile or "where is" to ask for directions. 
 Current options from the side of the user are asking to customize the profile in which case the customization process is entered again, asking for directions in which case different responses are preprogrammed depending on the roomnumber asked and ending the conversation. From the side of the system a console input can be given to prompt it to ask for help with a door as a possible future integration with a navigation system.
+
+
+## Limitations
+
+1. Talking Pepper is not integrated with the facial recognition system and has to be controlled through the console where at least the ID must be provided. In the current setup it also terminates after one conversation and was not tested for long use with multiple or returning conversation partners.
+2. Multiple Languages are poorly supported. All preprogrammed responses are in English and German but the speech recognition and language models are significantly worse if they are not used with English only. The sentiment analysis also does not correctly interpret german which could be helped with a simple keyword analysis to detect at least simple responses like "ja/nein".
+3. The Language model is fairly small to work on laptops however this does not allow for relevant conversations and even simple exchanges often lead to poor responses and even loops.
+4. The conversation history with the language model does not currently include anything said by the predefined text lines and is reset with each conversation.
+5. The greeting phrases currently draw from a small set of sentence parts. A better language model may be able to do generate good greetings without predefined answers.
+6. The directions given by the system are very simple, assume a constant location for the robot and are not currently accurate to the floor plan.
+7. The speech recognition is not reliable with names. A solution may be to allow a user to write their name on the tablet on pepper instead of saying it or after pepper misunderstands them.
+8. The tts voice of pepper could be replaced with a more modern ai tts and the audiofiles could be sent to pepper and played.
+9. The voice recording currently records multiple sound segments and appends them, a constant stream could improve audio quality and responsiveness.
+10. The audio recorded by pepper has a lot of background noise. Disabling peppers movement to prevent motor noises or filtering the audio may improve speech recognition.
+

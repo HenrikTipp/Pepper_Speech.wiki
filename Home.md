@@ -61,7 +61,8 @@ whisper needs to be installed using
 
 
 ## Program Workflow
-![uml](https://github.com/HenrikTipp/Pepper_Speech/assets/147323798/230d7c4e-04c9-49f3-8757-850bfcd8effb)
+[uml.pdf](https://github.com/HenrikTipp/Pepper_Speech/files/12841091/uml.pdf)
+
 
 The program is controlled by the Pepper_Speech class in pepper_speech.py which is the main file from which the programm can be executed. When started the user will be asked to provide an id, this would come from the facial recognition if combined.
 

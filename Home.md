@@ -61,7 +61,8 @@ whisper needs to be installed using
 
 
 ## Program Workflow
-![uml(1)](https://github.com/HenrikTipp/Pepper_Speech/assets/147323798/f3588522-2c35-4822-bfed-a822554d2849)
+![uml](https://github.com/HenrikTipp/Pepper_Speech/assets/147323798/230d7c4e-04c9-49f3-8757-850bfcd8effb)
+
 The program is controlled by the Pepper_Speech class in pepper_speech.py which is the main file from which the programm can be executed. When started the user will be asked to provide an id, this would come from the facial recognition if combined.
 
 Pepper_Speech initializes a [whisper](https://openai.com/research/whisper) speech recognition model in the speech recognition class which will be used to transcribe the audio files from the pepper robot into text. It also initializes a [persona](https://huggingface.co/af1tang/personaGPT?text=Hey+my+name+is+Julien%21+How+are+you%3F) language model in the Language_Model class. Lastly it initializes a basig sentiment analysis model from huggingface to determine when people respond positively or negatively to questions.

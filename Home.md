@@ -7,7 +7,7 @@ The purpose of Talking pepper was to enable pepper to speak freely/ have smallta
 ## Installation
 
 Everything was tested on a Ubuntu 22.04 as well as Ubuntu 20.04.
-To use this speech module for pepper you will need both a python2.7 and a python 3.1o installation on your system. 
+To use this speech module for pepper you will need both a python2.7 and a python 3.10 installation on your system. 
 
 `sudo apt install python2`
 `sudo apt install python3`

@@ -1,6 +1,6 @@
 ### Welcome to the Talking Pepper wiki!
 
-Talking Pepper was a student project in the AI-Lab, If you find it interesting, do the lab. Any poor implementations are the students(my) fault, not your tutors.
+Talking Pepper was a student project in the AI-Lab, If you find it interesting, do the lab. 
 
 The purpose of Talking pepper was to enable pepper to speak freely/ have smalltalk with you, to greet you, to give you some basic information like directions. Since repeatedly getting greeted by a robot could be annoying you should be able to customize how pepper should interact with you.
 
